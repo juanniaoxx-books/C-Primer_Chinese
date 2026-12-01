@@ -1,0 +1,10 @@
+# 站点构建产物
+site/
+# Python
+.venv/
+__pycache__/
+*.pyc
+# 系统
+.DS_Store
+# 原始 PDF 仅作本地抽取素材，不随仓库发布
+*.pdf

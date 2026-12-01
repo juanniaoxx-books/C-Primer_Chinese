@@ -1,0 +1,33 @@
+book:
+  title: C++ Primer 第 5 版
+  en_title: C++ Primer, Fifth Edition
+  edition: 第 5 版
+  authors: Stanley B. Lippman, Josée Lajoie, Barbara E. Moo
+  publisher: Addison-Wesley, 2013
+  site_url: https://example.github.io/cpp-primer-zh/
+  repo: 
+volumes:
+  - {"no": 第 1 卷, zh: 基础, en: The Basics}
+  - {"no": 第 2 卷, zh: C++ 标准库, en: The C++ Library}
+  - {"no": 第 3 卷, zh: 类设计者的工具, en: Tools for Class Authors}
+  - {"no": 第 4 卷, zh: 高级主题, en: Advanced Topics}
+chapters:
+  - {num: 1, src: c1.md, vol: 0, zh: 开始, en: Getting Started}
+  - {num: 2, src: c2.md, vol: 0, zh: 变量和基本类型, en: Variables and Basic Types}
+  - {num: 3, src: c3.md, vol: 0, zh: 字符串、向量和数组, en: "Strings, Vectors, and Arrays"}
+  - {num: 4, src: c4.md, vol: 0, zh: 表达式, en: Expressions}
+  - {num: 5, src: c5.md, vol: 0, zh: 语句, en: Statements}
+  - {num: 6, src: c6.md, vol: 0, zh: 函数, en: Functions}
+  - {num: 7, src: c7.md, vol: 0, zh: 类, en: Classes}
+  - {num: 8, src: c8.md, vol: 1, zh: IO 库, en: The IO Library}
+  - {num: 9, src: c9.md, vol: 1, zh: 顺序容器, en: Sequential Containers}
+  - {num: 10, src: c10.md, vol: 1, zh: 泛型算法, en: Generic Algorithms}
+  - {num: 11, src: c11.md, vol: 1, zh: 关联容器, en: Associative Containers}
+  - {num: 12, src: c12.md, vol: 1, zh: 动态内存, en: Dynamic Memory}
+  - {num: 13, src: c13.md, vol: 2, zh: 拷贝控制, en: Copy Control}
+  - {num: 14, src: c14.md, vol: 2, zh: 重载运算与类型转换, en: Overloaded Operations and Conversions}
+  - {num: 15, src: c15.md, vol: 2, zh: 面向对象程序设计, en: Object-Oriented Programming}
+  - {num: 16, src: c16.md, vol: 2, zh: 模板与泛型编程, en: Templates and Generic Programming}
+  - {num: 17, src: c17.md, vol: 3, zh: 标准库特殊设施, en: Specialized Library Facilities}
+  - {num: 18, src: c18.md, vol: 3, zh: 用于大型程序的工具, en: Tools for Large Programs}
+  - {num: 19, src: c19.md, vol: 3, zh: 特殊工具与技术, en: Specialized Tools and Techniques}
