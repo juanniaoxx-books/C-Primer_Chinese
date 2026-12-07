@@ -4,8 +4,8 @@ book:
   edition: 第 5 版
   authors: Stanley B. Lippman, Josée Lajoie, Barbara E. Moo
   publisher: Addison-Wesley, 2013
-  site_url: https://example.github.io/cpp-primer-zh/
-  repo: 
+  site_url: https://juanniaoxx.github.io/C-Primer_Chinese/
+  repo: https://github.com/juanniaoxx/C-Primer_Chinese
 volumes:
   - {"no": 第 1 卷, zh: 基础, en: The Basics}
   - {"no": 第 2 卷, zh: C++ 标准库, en: The C++ Library}
