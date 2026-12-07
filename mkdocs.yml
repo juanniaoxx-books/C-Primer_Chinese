@@ -3,7 +3,7 @@
 # 章节页、目录、术语表由 scripts/build_site.py 生成；nav 会自动写入标记区间
 # ---------------------------------------------------------------------------
 site_name: C++ Primer 第 5 版
-site_url: https://juanniaoxx.github.io/C-Primer_Chinese/
+site_url: https://juanniaoxx-books.github.io/C-Primer_Chinese/
 site_description: C++ Primer, Fifth Edition · 中文译注
 site_author: Stanley B. Lippman, Josée Lajoie, Barbara E. Moo
 copyright: 译文仅供学习交流 · 原书版权归原作者与出版方所有
@@ -102,7 +102,7 @@ nav:
 extra:
   generator: false
   homepage: .
-  repo: https://github.com/juanniaoxx/C-Primer_Chinese
+  repo: https://github.com/juanniaoxx-books/C-Primer_Chinese
   # BOOKNAV:START
   booknav:
     - text: 首页
